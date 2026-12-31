@@ -1,0 +1,27 @@
+{
+  "name": "hyper-commerce",
+  "private": true,
+  "description": "Hypermode Commerce",
+  "author": "Hypermode Inc.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "modus-as-build",
+    "lint": "eslint .",
+    "pretty": "prettier --write .",
+    "pretty:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@hypermode/modus-sdk-as": "0.17.5",
+    "json-as": "1.1.14"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.27.0",
+    "assemblyscript": "0.27.36",
+    "assemblyscript-prettier": "3.0.1",
+    "eslint": "9.27.0",
+    "prettier": "3.5.3",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.32.1"
+  }
+}

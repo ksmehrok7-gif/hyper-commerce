@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@config './tailwind.config.ts';
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
